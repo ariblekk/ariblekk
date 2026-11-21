@@ -4,9 +4,10 @@ Fullstack Developer dari Jakarta, Indonesia 🇮🇩
 Fokus bikin aplikasi web & mobile serta tools yang praktis dipakai. Saat ini sedang membangun **[Diginvited](https://diginvited.cloud/)**.
 
 ### Tech Stack
-- **Web:** Next.js, React, TypeScript, Tailwind CSS
+- **Frontend:** Next.js, React, TypeScript, Tailwind CSS
 - **Mobile:** Flutter, Dart
-- **Backend & Tools:** Node.js, Appwrite, Git, Vercel
+- **Backend:** Node.js, Appwrite
+- **Tools & Deployment:** Git, Vercel
 
 ### Projects
 - **[SproutLink](https://github.com/ariblekk/SproutLink)** — Platform link-in-bio dengan dashboard & tema custom (`Next.js`, `Clerk`, `Appwrite`)
